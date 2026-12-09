@@ -6,7 +6,7 @@
     "name": "grenudi",
     "email": "idunerg@gmail.com"
   },
-  "license": "MIT",
+  "license": "0BSD",
   "main": "index.js",
   "keywords": [
     "grenudi",
